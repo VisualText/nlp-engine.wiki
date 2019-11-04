@@ -1,2 +1,2 @@
-You will need to install the following packages:
+In order to compile the NLP Engine on linux, you will need to install the following packages:
 * unixodbc-dev
