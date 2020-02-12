@@ -9,8 +9,8 @@ Install libiodbc-3.52 or above. The apt-get for libio does not retrieve version 
 * https://sourceforge.net/projects/iodbc/files/iodbc/3.52.12/libiodbc-3.52.12.tar.gz/download
 * move the tar file to /usr/local
 * tar -xvf libiodbc-3.52.12.tar.gz
-* cd libiodbc-3.51.12
-* ./configure --prefix=/usr/local/stow/iodbc-3.51.12
+* cd libiodbc-3.52.12
+* ./configure --prefix=/usr/local/stow/iodbc-3.52.12
 * make
 * su root -c 'make install'
 
