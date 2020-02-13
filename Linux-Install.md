@@ -13,4 +13,6 @@ Install libiodbc-3.52 or above. Apt-get for libio does not retrieve version 3 so
 * ./configure --prefix=/usr/local/stow/iodbc-3.52.12
 * make
 * su root -c 'make install'
+* in the /usr/local/libiodbcXXX directory, search for libiodbc.a file and cd to that directory
+* cp libiodbc.a /usr/local/lib
 
