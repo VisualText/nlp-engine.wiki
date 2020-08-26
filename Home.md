@@ -7,7 +7,7 @@ In order to compile the NLP Engine on linux, you will need to install the follow
 
 Install libiodbc-3.52 or above. Apt-get for libio does not retrieve version 3 so it must be installed manually. (Yes this is a pain).
 * cd to /usr/local
-* https://sourceforge.net/projects/iodbc/files/iodbc/3.52.12/libiodbc-3.52.12.tar.gz
+* wget https://sourceforge.net/projects/iodbc/files/iodbc/3.52.12/libiodbc-3.52.12.tar.gz
 * tar -xvf libiodbc-3.52.12.tar.gz
 * cd libiodbc-3.52.12
 * ./configure --prefix=/usr/local/stow/iodbc-3.52.12
