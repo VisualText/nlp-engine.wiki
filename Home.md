@@ -3,6 +3,7 @@ In order to compile the NLP Engine on linux, you will need to install the follow
 * git clone https://github.com/VisualText/nlp-engine.git
 * cd nlp-engine
 * mkdir build
+* cd build
 * cmake ../
 * make
 
