@@ -1,7 +1,13 @@
 ## Get the NLP Engine for Linux
 In order to compile the NLP Engine on linux, you will need to install the following packages:
-* mkdir /dev/nlp
 * git clone https://github.com/VisualText/nlp-engine.git
+* cd nlp-engine
+* mkdir build
+* cmake ../
+* make
+
+## Test directory
+The test directory contains a call to the nlp engine using buffers.
 
 ## Install libiodbc Version 3
 
